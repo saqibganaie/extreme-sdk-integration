@@ -1,0 +1,4 @@
+{
+  "emulatorDevice1": { "specs": ["./tests/features/aiExpert.feature"] },
+  "emulatorDevice2": { "specs": ["./tests/features/login.feature"] }
+}
